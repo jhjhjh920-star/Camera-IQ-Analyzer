@@ -1,0 +1,5 @@
+# Python 3.13.7 x64, Tcl/Tk 8.6 (bundled with Windows CPython)
+numpy==2.5.5
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+Pillow==13.0.0

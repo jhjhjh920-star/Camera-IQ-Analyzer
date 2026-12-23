@@ -1,0 +1,45 @@
+{
+  "pair_id": "example-001",
+  "scene_id": "example-scene",
+  "split": "dev",
+  "rois": [
+    {
+      "id": "F1",
+      "kind": "flat",
+      "x": 64,
+      "y": 64
+    },
+    {
+      "id": "F2",
+      "kind": "flat",
+      "x": 448,
+      "y": 64
+    },
+    {
+      "id": "T1",
+      "kind": "texture",
+      "x": 192,
+      "y": 192
+    },
+    {
+      "id": "T2",
+      "kind": "texture",
+      "x": 448,
+      "y": 384
+    },
+    {
+      "id": "E1",
+      "kind": "edge",
+      "x": 160,
+      "y": 448,
+      "angle_deg": 0
+    },
+    {
+      "id": "E2",
+      "kind": "edge",
+      "x": 576,
+      "y": 544,
+      "angle_deg": 90
+    }
+  ]
+}
